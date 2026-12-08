@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 10:21 AM PT",
+ "updated": "2026-12-08 10:17 AM PT",
  "items": [
   {
    "file": "2026-wk01.json",
@@ -96,6 +96,14 @@
    "detail": "Nov 25-Dec 1",
    "date": null,
    "games": 16
+  },
+  {
+   "file": "2026-wk13.json",
+   "week": 13,
+   "label": "Week 13",
+   "detail": "Dec 2-8",
+   "date": null,
+   "games": 14
   }
  ]
 }
